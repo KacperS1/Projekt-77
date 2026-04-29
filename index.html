@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .zielony {
+            color: green;
+        }
+        .czerwony {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+        <h3>Czy mogę już iść do domu?</h3>
+        <p>
+        Godzina: 14: 
+        <input type="number" id="minuty" min="0" max="59">
+        <button id="sprawdz">Sprawdź</button>
+        </p>
+        <p id="wynik"></p>
+        <Script>
+            let minuty = document.getElementById('minuty')
+            let przycisk = document.getElementById('sprawdz');
+            let wynik = document.getElementById('wynik')
+
+            przycisk.addEventListener('click', function(Oblicz) {
+       
+            let wartosc = parseInt(minuty.value);
+
+            if (wartosc > 55) {
+                wynik.innerHTML = "Czas rozpocząć popołudnie"
+                wynik.className = "zielony" 
+            } 
+            else {
+                wynik.innerHTML = "Jeszcze się musimy pouczyć"
+                wynik.className = "czerwony"
+            }
+            })
+            
+           
+            
+        </Script>
+</body>
+</html>
